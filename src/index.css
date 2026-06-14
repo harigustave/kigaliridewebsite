@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #000;
+  color: white;
+  font-family: Inter, sans-serif;
+}
+
+.neon-text {
+  color: #00ff5a;
+}
+
+.neon-btn {
+  background: #00ff5a;
+  color: black;
+  transition: 0.3s;
+}
+
+.neon-btn:hover {
+  background: #00d84c;
+}
+
+.glow {
+  box-shadow: 0 0 25px rgba(0,255,90,.4);
+}
